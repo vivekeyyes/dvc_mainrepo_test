@@ -1,0 +1,3 @@
+[submodule "dvc_data_clone"]
+	path = dvc_data_clone
+	url = https://github.com/vivekeyyes/dvc_submodule_test.git
